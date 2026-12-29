@@ -1,0 +1,27 @@
+{
+  "cycle": "2026-11-C2",
+  "pay_date": "2026-11-23",
+  "statements": 157,
+  "leaf_kg": "55270.54",
+  "leaf_value": "1565697.97",
+  "bonus": "23396.77",
+  "gross": "1589094.74",
+  "recovered": {
+    "carry_forward": "7790.00",
+    "share_capital": "1825.94",
+    "loan": "20086.56",
+    "inputs": "182878.58"
+  },
+  "net": "1376513.66",
+  "paid": "1376508.00",
+  "bank": {
+    "count": 134,
+    "total": "1187594.00"
+  },
+  "cash": {
+    "count": 19,
+    "total": "188914.00"
+  },
+  "nothing_to_pay": 4,
+  "carry_forward_closing": "16086.42"
+}
